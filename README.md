@@ -30,9 +30,3 @@ flowchart LR
 
 I pointed `TARGET_URL` at a missing page. The function recorded a 404 and I received the "Website is DOWN" email.
 
-## Limitations and next steps
-
-- One failed check triggers an alert. Requiring two in a row would reduce false alarms.
-- The AWS resources were created in the console. Next: define them in Terraform.
-- Deployment is manual. Next: deploy from GitHub Actions using OIDC.
-- There are no automated tests in the repository yet.
