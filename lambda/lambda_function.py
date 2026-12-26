@@ -23,5 +23,4 @@ def lambda_handler(event, context):
         "status": status,
         "ms": round((time.time() - start) * 1000),
     }
-    print(result)
-    return result
+
